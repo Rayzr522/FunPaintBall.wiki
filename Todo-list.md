@@ -6,7 +6,7 @@ Create command handler | 5 | Complete
 Set up all utility classes | 3 | Complete
 Create `Minigame` code framework | 8 | Complete
 Create `Arena` state machine (timers and all) | 5 | Next goal
-Implement `Arena`s into `Minigame` class | 4 | Unfinished
+Implement Arenas into `Minigame` class | 4 | Unfinished
 Create command tree for creating arenas | 7 | Unfinished
 Add `Arena` game logic (deadly snowballs, death particles, etc.) | 4 | Unfinished
 Create commands for joining games | 4 | Unfinished
