@@ -14,3 +14,6 @@ Create voting system | 6 | Unfinished
 Slap pretty GUIs on everything | 5 | Unfinished
 Release | 2 | Unfinished
 Finish the GitHub wiki for FPB (currently stubs) | 3 | Unfinished
+
+### Helping out
+If you want to know in more detail what needs to be done, go to the [For contributors](https://github.com/Rayzr522/FunPaintBall/wiki/For-contributors) page.
