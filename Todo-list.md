@@ -13,3 +13,4 @@ Create commands for joining games | 4 | Unfinished
 Create voting system | 6 | Unfinished
 Slap pretty GUIs on everything | 5 | Unfinished
 Release | 2 | Unfinished
+Finish the GitHub wiki for FPB (currently stubs) | 3 | Unfinished
